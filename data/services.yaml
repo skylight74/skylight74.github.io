@@ -20,7 +20,7 @@ services:
   # Added 2026-07-10 per Mohamed's KEEP ruling on the old services list.
   - title: "Web3 Development"
     key: web3
-    body: "Permissioned blockchain development on Hyperledger Fabric: multi-org chaincode in TypeScript on Kubernetes, published at MedPower 2024 (SmartGridLedger)."
+    body: "Permissioned blockchain development on Hyperledger Fabric: TypeScript chaincode and Kubernetes configuration for a multi-organisation network, for a monitoring framework published at MedPower 2024 (SmartGridLedger)."
   - title: "Blockchain Security"
     key: chainsec
     body: "Smart-contract and chaincode review, permissioned-network security, and technical risk assessment of crypto ventures."
