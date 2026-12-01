@@ -13,11 +13,11 @@ honors:
   - title: "Türkiye Bursları (Turkish Government Scholarship), 2013"
     key: burslari
     detail: "Funded his BSc studies at Middle East Technical University (METU)."
-  # Date framing 2026-07-10 (Jan 2018). FINALIST attested by Mohamed 2026-07-13
-  # ("the honor was that we are finalists") — supersedes the earlier no-finalist note.
-  - title: "MIT Enterprise Forum Pan-Arab — Finalist, January 2018"
+  # Wording synced with base-cv 2026-12-01: semi-finalist (organiser's term and
+  # verified numbers); supersedes the earlier "finalist" wording.
+  - title: "MIT Enterprise Forum Pan Arab (Innovate for Refugees): semi-finalist team"
     key: mitef
-    detail: "Finalist team; three-day intensive entrepreneurship program (Amman, Jordan)."
+    detail: "Top 20 of 1,800+ applications. Amman, January 2018."
   # AINA presentation row REMOVED 2026-07-13 (Mohamed: honors = awards, not paper
   # credentials; the presentation stays visible in the publication note and the
   # ContainerVA project card). Original "1 conference" attestation actually meant
