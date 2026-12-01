@@ -24,7 +24,7 @@ projects:
     # github url removed 2026-07-13 (repo private/404 publicly — Mohamed chose
     # docs-only; GitBook verified loading: "Project Overview | Smart Grid Ledger").
     docs: "https://mohamed-amins-personal-organizat.gitbook.io/smart-grid-ledger"
-    body: "Authored original multi-org Fabric chaincode (TypeScript) on a Kubernetes + Istio network for secure energy-distribution settlement, published at MedPower 2024 (TÜBİTAK-funded)."
+    body: "Wrote Hyperledger Fabric chaincode (TypeScript) that records and queries energy-device readings (EV chargers, solar PV, smart meters, RTUs), with Kubernetes and Istio configuration for a multi-organisation Fabric network, for a monitoring framework published at MedPower 2024."
   # OSSArch + Container Security added 2026-07-11 (his ask). Wording from
   # legacy master-cv (its top-5 project strategy listed both); detail here
   # deliberately complements, not repeats, the experience bullets.
