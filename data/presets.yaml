@@ -6,7 +6,7 @@ stats:
   mvp:     { num: "3 mo",    label: "SIEM/SOAR MVP shipped vs 6–12 mo company norm", count: "3", post: " mo" }
   team:    { num: "6 eng",   label: "DevSecOps team formed, led, and trained", count: "6", post: " eng" }
   users:   { num: "270k",    label: "user housing platform, backend rebuild on AWS in staging", count: "270", post: "k" }
-  papers:  { num: "2",       label: "peer-reviewed papers — AINA (Springer) · MedPower, TÜBİTAK-funded", count: "2" }
+  papers:  { num: "2",       label: "peer-reviewed papers — AINA (Springer, TÜBİTAK-funded) · MedPower", count: "2" }
   # "+" dropped 2026-07-13, Mohamed: "4+ trained was just 4."
   trained: { num: "4",       label: "engineers & ASELSAN partners trained", count: "4" }
   # Added 2026-07-13 (Mohamed: "give what's needed not what exists"). All attested:
