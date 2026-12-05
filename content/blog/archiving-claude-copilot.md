@@ -16,4 +16,6 @@ So: archived. Not deleted, the repo stays up because the patterns still read wel
 
 What I actually kept is not code. It is the habit of treating an AI agent like a junior engineer with no context: write the brief properly, hand over exact interfaces, review what comes back, never accept "done" without evidence. That transfers to every tool that came after, and it will transfer to the next one too.
 
+Copilot's ideas continue in my router project, which is growing into something more mature.
+
 Tools should retire when the platform absorbs their reason to exist. This one did its job.
