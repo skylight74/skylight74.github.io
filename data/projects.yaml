@@ -44,7 +44,7 @@ projects:
   - name: "Housing-Listings Platform — Backend Rebuild"
     key: housing
     date: "2023 – Present"
-    body: "Built the PHP/Laravel backend of the rebuild of a live housing-listings platform on AWS (EC2, RDS, S3), designed as 10 services and run as a monorepo — 270k registered users, 360k+ cumulative listings; event-driven architecture, currently in staging."
+    body: "Built the PHP/Laravel backend of the rebuild of a live housing-listings platform on AWS (EC2, RDS, S3), designed as 10 services and run as a monorepo — 270k registered users, 360k+ cumulative listings; event-driven architecture."
   - name: "Container Security Vulnerability Assessment"
     key: containerva
     date: "2022"

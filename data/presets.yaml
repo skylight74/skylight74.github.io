@@ -5,7 +5,7 @@ stats:
   acc:     { num: "98.11%",  label: "IDS accuracy — first-author, AINA 2024 (Springer)", count: "98.11", post: "%" }
   mvp:     { num: "3 mo",    label: "SIEM/SOAR MVP shipped vs 6–12 mo company norm", count: "3", post: " mo" }
   team:    { num: "6 eng",   label: "DevSecOps team formed, led, and trained", count: "6", post: " eng" }
-  users:   { num: "270k",    label: "user housing platform, backend rebuild on AWS in staging", count: "270", post: "k" }
+  users:   { num: "270k",    label: "user housing platform, backend rebuild on AWS", count: "270", post: "k" }
   papers:  { num: "2",       label: "peer-reviewed papers — AINA (Springer, TÜBİTAK-funded) · MedPower", count: "2" }
   # "+" dropped 2026-07-13, Mohamed: "4+ trained was just 4."
   trained: { num: "4",       label: "engineers & ASELSAN partners trained", count: "4" }
@@ -73,7 +73,7 @@ presets:
     voice: terminal
     kicker: "Platform & Backend — Go, streaming, scale"
     # 2026-07-13: ML-edge tail restored per go-backend lane ("security and applied-ML edge").
-    summary_html: 'Backend engineer for <b>high-throughput Go systems</b>: sole-built a Kafka → ClickHouse stream engine sustaining <b>~400k events/sec</b> in load tests (Redis, OpenTelemetry), built the backend of a <b>270k-user platform</b> rebuild on AWS (designed as 10 services, run as a monorepo, in staging) — event-driven, gRPC, distributed systems, with a security and applied-ML edge (<b>AINA 2024, first author</b>).'
+    summary_html: 'Backend engineer for <b>high-throughput Go systems</b>: sole-built a Kafka → ClickHouse stream engine sustaining <b>~400k events/sec</b> in load tests (Redis, OpenTelemetry), built the backend of a <b>270k-user platform</b> rebuild on AWS (designed as 10 services, run as a monorepo) — event-driven, gRPC, distributed systems, with a security and applied-ML edge (<b>AINA 2024, first author</b>).'
     open_to: "Platform / Backend (Go) · SRE · DevSecOps"
     # go-backend lane keeps the AINA/ML edge and reads IC ("sole-designed") — acc restored,
     # listings dropped (same project as users cell = padding), team cut (IC lane, no fluff:
