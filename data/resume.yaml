@@ -5,7 +5,7 @@
 # mockup v2 rendering (facts unchanged). logo: fields currently unrendered
 # (text-only design) — kept for possible future use.
 experience:
-  - period: "Jan 2023 - Present"
+  - period: "2023 - Present"
     title: "Security & Software Engineer"
     company: "INDEPENDENT / FREELANCE"
     key: freelance
@@ -40,9 +40,8 @@ experience:
           <li>Assessed the codebases, architecture, and technical risk of 15-20 startup ventures to support investment decisions.</li>
           <li>Joined investor meetings and produced feasibility assessments for prospective deals.</li>
       </ul>
-  # Dates his final attestation 2026-07-11: Sep 2023 - Jul 2024 (start was
-  # September; LinkedIn's Jul 2023 start wrong, its Jul 2024 end right).
-  - period: "Sep 2023 - Jul 2024"
+  # End date corrected by him 2026-12-17: May 2024 (replaces Jul 2024).
+  - period: "Sep 2023 - May 2024"
     title: "Web3 Security Engineer / DevSecOps"
     company: "SARDIS"
     key: sardis
